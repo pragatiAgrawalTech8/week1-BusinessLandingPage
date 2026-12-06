@@ -92,3 +92,53 @@ img {
 .btn:hover {
     transform: translateY(-2px);
 }
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 4rem 0;
+}
+
+.hero-text {
+    flex: 1 1 380px;
+}
+
+.hero-tag {
+    margin: 0 0 0.8rem;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    line-height: 1.1;
+    margin: 0 0 1.2rem;
+}
+
+.hero-desc {
+    max-width: 52ch;
+    margin: 0 0 1.8rem;
+    color: var(--muted);
+    font-size: 1.1rem;
+}
+
+.hero-img {
+    flex: 1 1 340px;
+    max-width: 480px;
+    border-radius: var(--radius);
+}
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+}
