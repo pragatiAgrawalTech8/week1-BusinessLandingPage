@@ -125,7 +125,30 @@
                 </li>
             </ul>
         </section>
-         
+                 <section class="contact" id="contact">
+            <div class="contact-intro">
+                <h2>Let's build your website</h2>
+                <p>Tell us about your business and we will reply within one working day.</p>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required minlength="2" autocomplete="name">
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel" pattern="[0-9+\s\-]{7,15}" autocomplete="tel" title="Use 7 to 15 digits. You can include +, spaces or dashes.">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+
+                <p id="form-status" role="status"></p>
+
+                <button class="btn" type="submit">Send Message</button>
+            </form>
+        </section>
     </main>
     <script src="js/script.js"></script>
 </body>
