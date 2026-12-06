@@ -319,6 +319,7 @@ section[id] {
     display: block;
     font-size: 1.8rem;
     color: var(--primary);
+    white-space: nowrap;
 }
 
 .stats span {
