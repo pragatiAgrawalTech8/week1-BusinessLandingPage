@@ -1,3 +1,4 @@
+/* header section */
 :root {
     --bg: #ffffff;
     --surface: #f4f6fb;
@@ -142,6 +143,7 @@ img {
     background: transparent;
     color: var(--primary);
 }
+/* service section */
 .services {
     width: min(1100px, 92%);
     margin-inline: auto;
@@ -202,4 +204,82 @@ img {
 }
 section[id] {
     scroll-margin-top: 80px;
+}
+/* about section */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 4rem 0;
+}
+
+.about-text {
+    flex: 1 1 380px;
+    max-width: 560px;
+}
+
+.about-text h2 {
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    margin: 0 0 1rem;
+}
+
+.about-text p {
+    margin: 0 0 1rem;
+    color: var(--muted);
+}
+
+.stats {
+    display: flex;
+    flex: 1 1 320px;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.stats li {
+    flex: 1 1 130px;
+    padding: 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+}
+
+.stats strong {
+    display: block;
+    font-size: 1.8rem;
+    color: var(--primary);
+}
+
+.stats span {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.trust {
+    width: min(1100px, 92%);
+    margin-inline: auto;
+    padding: 4rem 0;
+}
+
+blockquote {
+    margin: 0;
+}
+
+blockquote p {
+    margin: 0 0 1rem;
+    color: var(--ink);
+    font-size: 1.05rem;
+}
+
+blockquote footer {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 600;
 }
